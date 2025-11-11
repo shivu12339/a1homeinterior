@@ -1,0 +1,192 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "slug": "modern-modular-kitchen-whitefield",
+      "title": "Modern Modular Kitchen - Whitefield",
+      "category": "Modular Kitchen",
+      "description": "A sleek and functional modular kitchen designed for a 3BHK apartment in Whitefield. Features include soft-close drawers, granite countertops, and ample storage space.",
+      "images": {
+        "before": "/images/modular-kitchen1.jpg",
+        "after": "/images/modular-kitchen2.jpg",
+        "gallery": [
+          "/images/modular-kitchen1.jpg",
+          "/images/modular-kitchen2.jpg",
+          "/images/modular-kitchen3.jpg",
+          "/images/modular-kitchen4.jpg",
+          "/images/modular-kitchen5.jpg",
+          "/images/modular-kitchen6.jpg"
+        ]
+      },
+      "details": {
+        "location": "Whitefield, Bangalore",
+        "area": "120 sq ft",
+        "duration": "15 days",
+        "budget": "₹2,80,000"
+      },
+      "features": [
+        "Soft-close hinges and drawers",
+        "Granite countertop",
+        "Modular cabinets with laminate finish",
+        "Built-in chimney and hob",
+        "Pull-out baskets and organizers"
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "contemporary-bedroom-wardrobe-hsr",
+      "title": "Contemporary Bedroom Wardrobe - HSR Layout",
+      "category": "Wardrobes",
+      "description": "Floor-to-ceiling wardrobe design with sliding doors and internal LED lighting. Maximizes storage while maintaining a clean, modern aesthetic.",
+      "images": {
+        "before": "/images/wardrobe1.jpg",
+        "after": "/images/wardrobe2.jpg",
+        "gallery": [
+          "/images/wardrobe1.jpg",
+          "/images/wardrobe2.jpg",
+          "/images/wardrobe3.jpg",
+          "/images/wardrobe4.jpg",
+          "/images/wardrobe5.jpg",
+          "/images/wardrobe6.jpg"
+        ]
+      },
+      "details": {
+        "location": "HSR Layout, Bangalore",
+        "area": "90 sq ft",
+        "duration": "10 days",
+        "budget": "₹1,85,000"
+      },
+      "features": [
+        "Sliding door mechanism",
+        "Internal LED lighting",
+        "Multiple shelves and hanging space",
+        "Drawer units with organizers",
+        "Mirror on one door panel"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "modern-pooja-unit-jp-nagar",
+      "title": "Modern Pooja Unit - JP Nagar",
+      "category": "Pooja Unit",
+      "description": "A beautifully crafted pooja unit featuring traditional jaali work, ambient lighting, and space-efficient design that blends spirituality with style.",
+      "images": {
+        "before": "/images/pooja-unit1.jpg",
+        "after": "/images/pooja-unit2.jpg",
+        "gallery": [
+          "/images/pooja-unit1.jpg",
+          "/images/pooja-unit2.jpg",
+          "/images/pooja-unit3.jpg",
+          "/images/pooja-unit4.jpg",
+          "/images/pooja-unit5.jpg",
+          "/images/pooja-unit6.jpg"
+        ]
+      },
+      "details": {
+        "location": "JP Nagar, Bangalore",
+        "area": "40 sq ft",
+        "duration": "7 days",
+        "budget": "₹65,000"
+      },
+      "features": [
+        "Jaali panel design with LED lighting",
+        "Compact yet elegant structure",
+        "Premium laminate finish",
+        "Carved doors with brass handles",
+        "Storage for pooja essentials",
+        "Designed for small and large homes"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "premium-tv-unit-wall-design-electronic-city",
+      "title": "Premium TV Unit & Wall Design - Electronic City",
+      "category": "TV Units",
+      "description": "Custom-designed TV unit with integrated storage and LED backlighting. Features a combination of open shelves and closed cabinets.",
+      "images": {
+        "before": "/images/tv-unit1.jpg",
+        "after": "/images/tv-unit2.jpg",
+        "gallery": [
+          "/images/tv-unit1.jpg",
+          "/images/tv-unit2.jpg",
+          "/images/tv-unit3.jpg",
+          "/images/tv-unit4.jpg"
+        ]
+      },
+      "details": {
+        "location": "Electronic City, Bangalore",
+        "area": "100 sq ft",
+        "duration": "8 days",
+        "budget": "₹1,20,000"
+      },
+      "features": [
+        "LED backlit TV panel",
+        "Open and closed storage",
+        "Cable management system",
+        "Laminate and veneer finish",
+        "Integrated sound system space"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "elegant-crockery-unit-indiranagar",
+      "title": "Elegant Crockery Unit - Indiranagar",
+      "category": "Crockery Unit",
+      "description": "A stylish crockery unit with glass shutters and internal lighting to showcase fine china and glassware.",
+      "images": {
+        "before": "/images/crockery1.jpg",
+        "after": "/images/crockery2.jpg",
+        "gallery": [
+          "/images/crockery1.jpg",
+          "/images/crockery2.jpg",
+          "/images/crockery3.jpg",
+          "/images/crockery4.jpg"
+        ]
+      },
+      "details": {
+        "location": "Indiranagar, Bangalore",
+        "area": "60 sq ft",
+        "duration": "7 days",
+        "budget": "₹75,000"
+      },
+      "features": [
+        "Toughened glass shutters",
+        "Internal LED strip lighting",
+        "Adjustable shelves",
+        "Soft-close hinges",
+        "Designer handles and fittings"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "complete-home-interior-sarjapur",
+      "title": "Complete Home Interior - Sarjapur Road",
+      "category": "Complete Interior",
+      "description": "Full home interior for a 2BHK apartment including modular kitchen, wardrobes, TV unit, false ceiling, and wooden flooring.",
+      "images": {
+        "before": "/images/partitions1.jpg",
+        "after": "/images/partitions2.jpg",
+        "gallery": [
+          "/images/modular-kitchen3.jpg",
+          "/images/wardrobe3.jpg",
+          "/images/tv-unit3.jpg",
+          "/images/false-ceiling3.jpg",
+          "/images/wardrobe6.jpg"
+        ]
+      },
+      "details": {
+        "location": "Sarjapur Road, Bangalore",
+        "area": "900 sq ft",
+        "duration": "30 days",
+        "budget": "₹7,50,000"
+      },
+      "features": [
+        "Complete interior design and execution",
+        "Modular kitchen and wardrobes",
+        "False ceiling with lighting",
+        "Wooden flooring and wall paneling",
+        "Custom furniture and decor"
+      ]
+    }
+  ]
+}
